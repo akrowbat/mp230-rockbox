@@ -1,0 +1,22 @@
+# Build outputs and local caches
+/build/
+/build-*/
+/.venv/
+/toolchain/
+/.cache/
+__pycache__/
+*.pyc
+*.log
+*.tmp
+*.part
+/rockbox-full.tar
+/smartlink_flash/
+
+# Private/device-specific and vendor files (never commit these)
+/backups/
+/backup/
+/fr-update.up
+/*.up
+/n177-rockbox-2M.bin
+/stock-backup*.bin
+/artifacts/
